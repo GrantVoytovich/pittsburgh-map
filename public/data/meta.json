@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-11-30T22:29:22.420Z",
+  "generated_at": "2026-12-07T22:49:26.836Z",
   "sources": {
     "bathrooms": {
-      "fetched_at": "2026-11-30T22:29:22.420Z",
+      "fetched_at": "2026-12-07T22:49:26.836Z",
       "count": 292,
       "note": "OSM toilets: 76, Refuge: 296"
     },
     "parking": {
-      "fetched_at": "2026-11-30T22:29:22.420Z",
-      "count": 3629,
-      "note": "OSM lots/garages: 2617, WPRDC meters: 1022; meter rates as of 2019"
+      "fetched_at": "2026-12-07T22:49:26.836Z",
+      "count": 3627,
+      "note": "OSM lots/garages: 2615, WPRDC meters: 1022; meter rates as of 2019"
     },
     "water": {
-      "fetched_at": "2026-11-30T22:29:22.420Z",
-      "count": 56,
+      "fetched_at": "2026-12-07T22:49:26.836Z",
+      "count": 53,
       "note": "OpenStreetMap drinking_water"
     },
     "ev": {
-      "fetched_at": "2026-11-30T22:29:22.420Z",
+      "fetched_at": "2026-12-07T22:49:26.836Z",
       "count": 14,
       "note": "OpenStreetMap charging_station"
     },
     "gas": {
-      "fetched_at": "2026-11-30T22:29:22.420Z",
+      "fetched_at": "2026-12-07T22:49:26.836Z",
       "count": 127,
       "note": "OpenStreetMap fuel"
     },
